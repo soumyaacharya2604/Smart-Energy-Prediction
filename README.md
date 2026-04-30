@@ -12,16 +12,19 @@ This project predicts household energy consumption using Machine Learning models
 
 ## Dataset
 
-Due to large file size, dataset is not uploaded here.
+The dataset used is:
 
-👉 Download dataset from:
+Individual Household Electric Power Consumption Dataset
+
+Download from:
 https://archive.ics.uci.edu/ml/machine-learning-databases/00235/household_power_consumption.zip
 
-📁 After downloading:
+Note:
+The original dataset is provided in `.txt` format.  
+For this project, it has been converted to `.csv` format for easier processing.
+
+After downloading:
 Extract the file and place it in the project folder.
-
-Note: The dataset file may be in `.txt` format but contains the same data as the CSV used in this project.
-
 ---
 
 ##  Requirements
