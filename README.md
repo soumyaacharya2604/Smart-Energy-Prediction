@@ -10,15 +10,17 @@ This project predicts household energy consumption using Machine Learning models
 
 ---
 
-##  Dataset
+## Dataset
 
 Due to large file size, dataset is not uploaded here.
 
 👉 Download dataset from:
-https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set
+https://archive.ics.uci.edu/ml/machine-learning-databases/00235/household_power_consumption.zip
 
 📁 After downloading:
-Place `household_power_consumption.csv` in the same folder as the notebook.
+Extract the file and place it in the project folder.
+
+Note: The dataset file may be in `.txt` format but contains the same data as the CSV used in this project.
 
 ---
 
